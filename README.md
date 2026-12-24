@@ -192,13 +192,13 @@ See the [Contributing Guide](https://github.com/Fozikio/.github/blob/main/CONTRI
 ## Related Projects
 
 - [cortex-engine](https://github.com/Fozikio/cortex-engine) — Cognitive memory layer for AI agents (ships with Reflex rules)
-- [sigil](https://github.com/Fozikio/sigil) — Agent control surface
+- [sigil](https://github.com/Fozikio/sigil) — Agent control surface (archived)
 - [fozikio.com](https://www.fozikio.com) — Documentation and guides
 - [r/fozikio](https://www.reddit.com/r/Fozikio/) — Community
 
 ## Background
 
-Reflex is the successor to [Hookify](https://github.com/anthropics/claude-code-plugins), a Claude Code plugin that used markdown files with YAML frontmatter for hook rules. Reflex takes the same idea -- rules as data -- and makes it portable, typed, and enforceable across any agent runtime.
+Reflex is the successor to [Hookify](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/hookify), a Claude Code plugin that used markdown files with YAML frontmatter for hook rules. Reflex takes the same idea -- rules as data -- and makes it portable, typed, and enforceable across any agent runtime.
 
 Part of the [Fozikio](https://github.com/Fozikio) agent toolkit.
 
